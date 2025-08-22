@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/blogapp/static/css/main.23b3a123.css",
+    "main.js": "/blogapp/static/js/main.b60db7cf.js",
+    "static/js/453.961345b6.chunk.js": "/blogapp/static/js/453.961345b6.chunk.js",
+    "static/media/technology.jpg": "/blogapp/static/media/technology.cf1268f8d72d9e7e52e9.jpg",
+    "static/media/content.jpg": "/blogapp/static/media/content.35772b1cd522de859625.jpg",
+    "static/media/images.jpg": "/blogapp/static/media/images.b6d1dd1b9b86d2bec1dc.jpg",
+    "static/media/bootstrap-icons.woff?": "/blogapp/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/blogapp/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/Blog.png": "/blogapp/static/media/Blog.fbdcbee9dc9c2d589ab4.png",
+    "index.html": "/blogapp/index.html",
+    "main.23b3a123.css.map": "/blogapp/static/css/main.23b3a123.css.map",
+    "main.b60db7cf.js.map": "/blogapp/static/js/main.b60db7cf.js.map",
+    "453.961345b6.chunk.js.map": "/blogapp/static/js/453.961345b6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.23b3a123.css",
+    "static/js/main.b60db7cf.js"
+  ]
+}
